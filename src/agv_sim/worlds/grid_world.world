@@ -1,0 +1,404 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+<world name="agv_grid_world">
+
+<include>
+  <uri>model://ground_plane</uri>
+</include>
+
+<include>
+  <uri>model://sun</uri>
+</include>
+
+<model name="obs_1">
+  <static>true</static>
+  <pose>0.75 0.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_2">
+  <static>true</static>
+  <pose>1.75 0.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_3">
+  <static>true</static>
+  <pose>2.75 0.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_4">
+  <static>true</static>
+  <pose>0.75 1.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_5">
+  <static>true</static>
+  <pose>1.75 1.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_6">
+  <static>true</static>
+  <pose>2.75 1.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_7">
+  <static>true</static>
+  <pose>0.75 2.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_8">
+  <static>true</static>
+  <pose>1.75 2.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_9">
+  <static>true</static>
+  <pose>2.75 2.75 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_10">
+  <static>true</static>
+  <pose>0.75 3.25 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_11">
+  <static>true</static>
+  <pose>1.75 3.25 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_12">
+  <static>true</static>
+  <pose>2.75 3.25 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_13">
+  <static>true</static>
+  <pose>0.75 4.25 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_14">
+  <static>true</static>
+  <pose>1.75 4.25 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+<model name="obs_15">
+  <static>true</static>
+  <pose>2.75 4.25 0.25 0 0 0</pose>
+
+  <link name="link">
+
+    <collision name="collision">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </collision>
+
+    <visual name="visual">
+      <geometry>
+        <box>
+          <size>0.5 0.5 0.5</size>
+        </box>
+      </geometry>
+    </visual>
+
+  </link>
+
+</model>
+
+</world>
+</sdf>
